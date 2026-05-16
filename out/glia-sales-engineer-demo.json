@@ -1,0 +1,85 @@
+{
+  "buyer": "Glia",
+  "role": "Senior Sales Engineer",
+  "proof": "Financial-services AI conversation routing and handoff demo",
+  "cases": [
+    {
+      "id": "cu-001",
+      "channel": "voice",
+      "segment": "credit_union_member",
+      "transcript": "I cannot get into mobile banking and my debit card was declined twice. I am worried something fraudulent happened.",
+      "balanceAtRisk": 4200,
+      "waitMinutes": 11,
+      "intent": "fraud",
+      "score": 61,
+      "route": "AI verification plus human fraud specialist",
+      "compliance_controls": [
+        "identity_verification",
+        "fraud_disclosure",
+        "audit_log"
+      ],
+      "sales_engineer_talk_track": "Lead with account safety, preserve channel context, and transfer with verified facts.",
+      "glia_value_mapping": [
+        "Unify AI and human agent context across channel transitions",
+        "Reduce repeated discovery for financial-services customers",
+        "Preserve compliance audit evidence for sensitive conversations"
+      ]
+    },
+    {
+      "id": "bank-014",
+      "channel": "chat",
+      "segment": "small_business",
+      "transcript": "We need help wiring payroll today. The old bot sent me in circles and I need a human who can see the previous messages.",
+      "balanceAtRisk": 18500,
+      "waitMinutes": 7,
+      "intent": "urgent_operations",
+      "score": 47,
+      "route": "AI triage plus treasury operations handoff",
+      "compliance_controls": [
+        "business_identity_check",
+        "wire_risk_review",
+        "handoff_summary"
+      ],
+      "sales_engineer_talk_track": "Quantify urgency, prevent repeated discovery, and give the banker a complete pre-brief.",
+      "glia_value_mapping": [
+        "Unify AI and human agent context across channel transitions",
+        "Reduce repeated discovery for financial-services customers",
+        "Preserve compliance audit evidence for sensitive conversations"
+      ]
+    },
+    {
+      "id": "cu-032",
+      "channel": "sms",
+      "segment": "mortgage_customer",
+      "transcript": "Can I skip a payment after storm damage? I need options but do not want to hurt my credit.",
+      "balanceAtRisk": 220000,
+      "waitMinutes": 4,
+      "intent": "hardship",
+      "score": 66,
+      "route": "AI education plus mortgage servicing specialist",
+      "compliance_controls": [
+        "no_credit_advice_overclaim",
+        "servicing_policy_check",
+        "empathetic_language"
+      ],
+      "sales_engineer_talk_track": "Offer options language, avoid promises, and route to servicing with hardship context.",
+      "glia_value_mapping": [
+        "Unify AI and human agent context across channel transitions",
+        "Reduce repeated discovery for financial-services customers",
+        "Preserve compliance audit evidence for sensitive conversations"
+      ]
+    }
+  ],
+  "qa": {
+    "all_cases_classified": true,
+    "all_cases_have_compliance_controls": true,
+    "all_cases_have_sales_talk_track": true,
+    "channel_count": 3,
+    "highest_priority_case": "cu-032"
+  },
+  "application_positioning": [
+    "I would show Glia buyers a concrete before/after workflow, not a generic AI promise.",
+    "The demo connects technical architecture to bank and credit-union buying concerns: risk, continuity, and measurable service lift.",
+    "Samantha can extend this into custom demos per prospect vertical."
+  ]
+}
